@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>เว็บตัวอย่างของฉัน</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            background-image: url('จก.jpg'); /* ใส่รูปภาพที่นี่ */
+            background-size: cover; /* ให้รูปเต็มหน้าจอ */
+            background-position: center; /* จัดกึ่งกลางรูป */
+            background-repeat: no-repeat; /* ไม่ให้รูปซ้ำ */
+            text-align: center; 
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff; /* กำหนดสีตัวอักษรเป็นขาว */
+        }
+        h1 { 
+            margin-bottom: 20px;
+        }
+        p { 
+            font-size: 20px;
+            margin-bottom: 40px;
+        }
+        button { 
+            padding: 25px 50px; 
+            font-size: 28px; 
+            border-radius: 12px; 
+            background-color: rgba(7, 218, 255, 0.85); /* ทำปุ่มโปร่งเล็กน้อย */
+            color: #ffffff; 
+            border: none; 
+            cursor: pointer; 
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        button:hover {
+            background-color: rgba(0, 0, 0, 0.85);
+            transform: scale(1.05); /* ปรับให้ปุ่มขยายเล็กน้อยเมื่อ hover */
+        }
+    </style>
+</head>
+<body>
+    <h1>มาตรวจเศษแก้วกัน!</h1>
+    <p>⬇</p>
+    <button onclick="alert('ดีใจด้วยยย!')">RUN</button>
+</body>
+</html>
